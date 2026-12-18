@@ -1,9 +1,3 @@
-
-vim.opt.runtimepath:append({"/nix/store/pj4f63pfx42kd3a25shixvbpb5sq3fn4-treesitter-queries-extends"})
-
-
-
-
 -- SECTION: theme
 
 -- Catppuccin theme
@@ -60,16 +54,8 @@ vim.g.maplocalleader = ","
 
 -- SECTION: basic
 
-
-
-
-
-
-
-
 vim.o.smartcase = false
 vim.o.ignorecase = false
-
 
 
 -- SECTION: optionsScript
